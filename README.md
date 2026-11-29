@@ -409,7 +409,7 @@ print("Execution time:", end - start, "seconds")
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/94afebbb-f652-4f51-b996-593817be0fd2)
+<img width="824" height="120" alt="image" src="https://github.com/user-attachments/assets/6d82b464-96bf-42eb-8e57-a79208dd2c3e" />
 
 
 [Back to Index](#index)
