@@ -800,7 +800,7 @@ print("Sorted array:", arr)
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/d5aca296-2dec-4864-af59-bc96984513e1)
+<img width="833" height="70" alt="image" src="https://github.com/user-attachments/assets/d5cb8ba2-ec64-4940-9a0a-acc62b84acea" />
 
 
 
