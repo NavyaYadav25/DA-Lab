@@ -374,7 +374,7 @@ plt.show()
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/b53c2148-2ea4-4625-bc6b-8171c2ba3ca9)
+<img width="780" height="430" alt="image" src="https://github.com/user-attachments/assets/62282f3c-5e0c-4dd4-8596-15539497052d" />
 
 
 [Back to Index](#index)
