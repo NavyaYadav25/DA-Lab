@@ -965,8 +965,7 @@ else:
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/12d65db2-af5e-45da-8407-1bcdb859d02d)
-
+<img width="350" height="64" alt="image" src="https://github.com/user-attachments/assets/b25d0d57-f7cb-484f-a98d-c2824b890b56" />
 
 [Back to Index](#index)
 
@@ -998,7 +997,7 @@ else:
 
 ## Sample Output
 
-![image](https://github.com/user-attachments/assets/4f106416-8e3b-4da7-af0d-d78bfadd9d56)
+<img width="293" height="61" alt="image" src="https://github.com/user-attachments/assets/a3138820-20f1-418a-a2d0-3fac0d03d969" />
 
 
 
@@ -1031,7 +1030,7 @@ else:
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/adf5a4a1-8da3-45cf-93f7-21e40ad20847)
+<img width="267" height="59" alt="image" src="https://github.com/user-attachments/assets/8001de4b-a064-4bdc-81c3-78dfef463157" />
 
 
 
@@ -1066,7 +1065,7 @@ else:
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/8e1d1f53-6111-470f-8691-2b2d60d4bed0)
+<img width="453" height="118" alt="image" src="https://github.com/user-attachments/assets/403e64e5-b95c-480e-af8e-79fc5cc03435" />
 
 
 
@@ -1116,7 +1115,7 @@ g.display()
 
 ## Sample Output
 
-![image](https://github.com/user-attachments/assets/f92b9931-1d85-4352-900e-a4a50db53231)
+<img width="453" height="118" alt="image" src="https://github.com/user-attachments/assets/2cf2a926-5852-4dae-b7c4-93138fb02f8f" />
 
 
 
@@ -1152,7 +1151,7 @@ for vertex, edges in graph.items():
 
 ## Sample Output
 
-![image](https://github.com/user-attachments/assets/f3ef02a5-8e43-4fa4-94af-ba3bab0f3ab1)
+<img width="373" height="204" alt="image" src="https://github.com/user-attachments/assets/baaf7144-c396-4673-bdde-66c622cf6312" />
 
 
 
@@ -1197,7 +1196,7 @@ for vertex, edges in graph.items():
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/e3834fac-9dde-4f8e-8e0d-22ee8b89e71b)
+<img width="268" height="220" alt="image" src="https://github.com/user-attachments/assets/37c38fb6-9d37-49d2-a907-00d42bd0a444" />
 
 
 [Back to Index](#index)
@@ -1246,7 +1245,7 @@ print()
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/2cbd0aa9-07b4-4242-b918-21b11a24e607)
+<img width="230" height="74" alt="image" src="https://github.com/user-attachments/assets/bdc318ad-e039-4783-bfdd-14724850f6be" />
 
 
 
@@ -1289,7 +1288,7 @@ print()
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/0966fd0a-ad1c-48a6-b735-841155c1b75c)
+<img width="248" height="59" alt="image" src="https://github.com/user-attachments/assets/fa504cc6-c54e-4f51-bcb0-e89096a7920a" />
 
 
 
@@ -1350,7 +1349,7 @@ bellman_ford(vertices, edges, 'A')
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/ebaf5455-b470-4842-a9f4-188a85e6512a)
+<img width="369" height="122" alt="image" src="https://github.com/user-attachments/assets/c0c0b770-2b45-46cd-bd3c-a95527a5900f" />
 
 
 
@@ -1406,7 +1405,7 @@ dijkstra(graph, 'A')
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/8d06cc4e-0334-479e-af10-b023d5ee97a0)
+<img width="356" height="131" alt="image" src="https://github.com/user-attachments/assets/0d7de1d2-362e-4140-8ef1-6c853a73ea5d" />
 
 
 
@@ -1458,7 +1457,7 @@ def analyze_complexity():
 analyze_complexity()
 ```
 
-![image](https://github.com/user-attachments/assets/6990aeb1-dc75-48f3-a4d5-f6ba31d81746)
+<img width="733" height="339" alt="image" src="https://github.com/user-attachments/assets/2be442aa-6862-4f13-a1a3-20918b1e55ff" />
 
 
 
@@ -1547,7 +1546,7 @@ print("Dijkstra's Algorithm:", dijkstra(V, edges, source))
 print("Bellman-Ford Algorithm:",
       bellman_ford(V, edges, source))
 ```
-![image](https://github.com/user-attachments/assets/e16c6e67-34c8-4462-b349-888e21816c3f)
+<img width="473" height="79" alt="image" src="https://github.com/user-attachments/assets/426a8932-d5da-4797-acba-c405c2cb1aa5" />
 
 
 
@@ -1662,7 +1661,7 @@ for name, result in [
     print("Total MST weight:", total)
 ```
 
-![image](https://github.com/user-attachments/assets/1d098290-fc13-4997-baba-b3621c82062b)
+<img width="668" height="158" alt="image" src="https://github.com/user-attachments/assets/e8b32aa4-c6cb-4056-83b8-92e9410b3f2f" />
 
 
 [Back to Index](#index)
@@ -1730,7 +1729,7 @@ def prim_mst(graph, V):
 
 prim_mst(graph, V)
 ```
-![image](https://github.com/user-attachments/assets/35ea4bd7-39db-43fb-9ace-d62b8169baf2)
+<img width="389" height="133" alt="image" src="https://github.com/user-attachments/assets/17f02a94-d1ae-4957-a97b-ee76dad5ed64" />
 
 
 [Back to Index](#index)
@@ -1813,7 +1812,7 @@ def kruskal_mst(V, edges):
 
 kruskal_mst(V, edges)
 ```
-![image](https://github.com/user-attachments/assets/37392d0b-a732-4e5f-a908-588deae5e9eb)
+<img width="348" height="130" alt="image" src="https://github.com/user-attachments/assets/34000284-8ca7-4ef0-b282-8fffe76404e5" />
 
 
 [Back to Index](#index)
@@ -1884,7 +1883,7 @@ for u, v, weight in mst:
 
 print("Minimum Total Weight:", total_weight)
 ```
-![image](https://github.com/user-attachments/assets/1a216a18-f66b-4783-88c7-5142d0516f3d)
+<img width="325" height="142" alt="image" src="https://github.com/user-attachments/assets/675cec1a-18bd-4c53-8d80-1b4e6cc1b340" />
 
 
 
@@ -1927,7 +1926,7 @@ print("Shortest Distance Matrix:")
 for row in dist:
     print(row)
 ```
-![image](https://github.com/user-attachments/assets/a5fbccf0-b1e1-42d2-ac5c-28d8a8cf85ab)
+<img width="272" height="116" alt="image" src="https://github.com/user-attachments/assets/a02e3985-be75-4665-97d1-fa1a92c3f029" />
 
 
 [Back to Index](#index)
@@ -1979,7 +1978,7 @@ for row in dist:
         for x in row
     ])
 ```
-![image](https://github.com/user-attachments/assets/5488b954-328e-4128-b38a-b763104539d8)
+<img width="422" height="179" alt="image" src="https://github.com/user-attachments/assets/be496257-1254-4851-9c58-56c7f1633c5a" />
 
 
 
@@ -2029,7 +2028,7 @@ else:
     print("Minimum distance:", int(dist[source][destination]))
 ```
 
-![image](https://github.com/user-attachments/assets/c5fd24fc-7b32-495d-8e02-fb3fa7dca14b)
+<img width="410" height="180" alt="image" src="https://github.com/user-attachments/assets/81a6bedc-cfe4-41e1-90b6-d78809449460" />
 
 
 [Back to Index](#index)
@@ -2158,7 +2157,7 @@ greedy_knapsack(weights, profits, capacity)
 
 ```
 
-![image](https://github.com/user-attachments/assets/1f505444-94ff-4fc6-b020-1badbedb92ff)
+<img width="462" height="235" alt="image" src="https://github.com/user-attachments/assets/4d08f212-d382-4220-bb6b-4a6c433fa668" />
 
 [Back to Index](#index)
 
@@ -2244,7 +2243,7 @@ fractional_knapsack(weights, profits, capacity)
 
 ```
 
-![image](https://github.com/user-attachments/assets/46d7ecfa-7797-4236-9eeb-9a1fd3565f59)
+<img width="801" height="419" alt="image" src="https://github.com/user-attachments/assets/5e617f17-c6da-4b53-8935-66f5c877e5db" />
 
 
 [Back to Index](#index)
