@@ -539,7 +539,7 @@ else:
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/b8990fff-da45-4453-8b14-9daa8175e373)
+<img width="907" height="79" alt="image" src="https://github.com/user-attachments/assets/d91218dd-bcdd-417a-b46a-7e546f2e0187" />
 
 
 
