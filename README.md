@@ -716,7 +716,8 @@ print("Sorted array:", quick_sort(arr))
 ```
 
 ## Sample Output
-![Uploading image.png…]()
+
+<img width="762" height="72" alt="image" src="https://github.com/user-attachments/assets/dea23925-3371-4997-ab73-e6f0a96d3822" />
 
 
 
