@@ -877,7 +877,7 @@ print("Updated array:", arr)
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/cb041de9-4df9-4203-9dcc-431ade94ecbd)
+<img width="828" height="87" alt="image" src="https://github.com/user-attachments/assets/7d4d8096-47e2-4d1f-b695-ca814a945fdf" />
 
 
 
