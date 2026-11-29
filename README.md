@@ -965,7 +965,7 @@ else:
 ```
 
 ## Sample Output
-<img width="350" height="64" alt="image" src="https://github.com/user-attachments/assets/b25d0d57-f7cb-484f-a98d-c2824b890b56" />
+<img width="333" height="83" alt="image" src="https://github.com/user-attachments/assets/7aba8058-440b-4038-add8-835834d96419" />
 
 [Back to Index](#index)
 
@@ -997,7 +997,7 @@ else:
 
 ## Sample Output
 
-<img width="293" height="61" alt="image" src="https://github.com/user-attachments/assets/a3138820-20f1-418a-a2d0-3fac0d03d969" />
+<img width="350" height="64" alt="image" src="https://github.com/user-attachments/assets/086bf8f1-39e5-4384-86de-66355e55ee71" />
 
 
 
@@ -1030,7 +1030,7 @@ else:
 ```
 
 ## Sample Output
-<img width="267" height="59" alt="image" src="https://github.com/user-attachments/assets/8001de4b-a064-4bdc-81c3-78dfef463157" />
+<img width="267" height="59" alt="image" src="https://github.com/user-attachments/assets/268927ed-f723-4c5b-920b-42a8e702af66" />
 
 
 
@@ -1065,7 +1065,7 @@ else:
 ```
 
 ## Sample Output
-<img width="453" height="118" alt="image" src="https://github.com/user-attachments/assets/403e64e5-b95c-480e-af8e-79fc5cc03435" />
+<img width="267" height="59" alt="image" src="https://github.com/user-attachments/assets/195c94ba-661b-488e-889f-4bf994a960e5" />
 
 
 
