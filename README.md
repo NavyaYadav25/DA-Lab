@@ -2094,7 +2094,7 @@ plt.show()
 
 ```
 
-![image](https://github.com/user-attachments/assets/c29d197c-d113-420f-b96a-c5e6dcc0b856)
+<img width="862" height="457" alt="image" src="https://github.com/user-attachments/assets/5adc74b5-ba9f-47f8-b017-c61eeadba23e" />
 
 
 [Back to Index](#index)
