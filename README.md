@@ -508,7 +508,7 @@ exponential(n)
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/266fcba2-f3bc-4b43-8980-a8dfda0d8846)
+<img width="910" height="204" alt="image" src="https://github.com/user-attachments/assets/18837285-1198-4706-9400-1ba0a84c331e" />
 
 
 
