@@ -849,7 +849,7 @@ print("Sorted array:", bucket_sort(arr))
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/65961b08-ab39-45bd-94dd-4e8367efb031)
+<img width="732" height="75" alt="image" src="https://github.com/user-attachments/assets/b49a94ae-44ac-428b-817a-87008149e538" />
 
 
 
