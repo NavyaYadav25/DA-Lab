@@ -1,4 +1,3 @@
-# DA-Lab
 <div align="center">
 
 # MODY UNIVERSITY OF SCIENCE AND TECHNOLOGY
