@@ -679,7 +679,7 @@ print("Descending order:", desc)
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/dc7caa62-0559-4364-9658-e0114c6b9513)
+<img width="814" height="85" alt="image" src="https://github.com/user-attachments/assets/d73f8d04-0613-42d4-8b00-f6662aed07ec" />
 
 
 
