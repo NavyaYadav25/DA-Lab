@@ -765,7 +765,7 @@ print("Sorted array:", merge_sort(arr))
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/9dc0f95f-22f4-4fa8-9373-83380652708f)
+<img width="676" height="72" alt="image" src="https://github.com/user-attachments/assets/b6803dcd-f69b-44e5-93a7-d2059061a57b" />
 
 
 
