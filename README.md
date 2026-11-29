@@ -340,7 +340,7 @@ while True:
 
 ## Sample Output
 
-![image](https://github.com/user-attachments/assets/75c9bcec-9870-420e-9742-9fcbce2405c0)
+<img width="793" height="587" alt="image" src="https://github.com/user-attachments/assets/95cc98ba-9afe-4e8d-86e3-a1a50eb5e576" />
 
 
 
