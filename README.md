@@ -608,7 +608,7 @@ print("Largest element:", largest)
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/be999c2a-52b7-4060-8f91-6874575a18d2)
+<img width="733" height="72" alt="image" src="https://github.com/user-attachments/assets/fdb9e248-15f0-4eff-a28e-e1efed787f30" />
 
 
 
