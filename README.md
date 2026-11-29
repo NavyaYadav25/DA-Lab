@@ -639,7 +639,7 @@ print("Smallest element:", smallest)
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/18c8c8c0-a420-41f9-9ea3-ba4054c7c44e)
+<img width="648" height="69" alt="image" src="https://github.com/user-attachments/assets/9f1c5490-80e0-4af7-ae7b-553e3278775f" />
 
 
 
