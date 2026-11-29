@@ -937,7 +937,7 @@ else:
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/0a0294cb-0f18-4550-8da0-9c5faffdba67)
+<img width="704" height="103" alt="image" src="https://github.com/user-attachments/assets/38e81062-9c2b-43d8-95c5-bceffedbed21" />
 
 
 [Back to Index](#index)
