@@ -443,7 +443,7 @@ tracemalloc.stop()
 ```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/ce40bbc9-067d-44c1-a1a4-18a3a11c2449)
+<img width="902" height="130" alt="image" src="https://github.com/user-attachments/assets/8181aec7-309f-4c75-af13-bc727de62ad4" />
 
 
 
